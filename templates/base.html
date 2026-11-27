@@ -3,7 +3,7 @@
  <head>
 	<meta charset= "utf-8">
 	<title>Gestore Delle Spese</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
  </head>
 
  <body> 
@@ -16,7 +16,9 @@
 
        <h3>Tipo di spesa da memorizzare:</h3>
         <ol>
-      
+      {%for x in spese  %}
+        <li>{{x}}</li>
+          {% endfor %}
         <li>Mutuo casa</li>
          <br><br>
         <li>Assicurazione Macchina</li>
@@ -55,7 +57,7 @@
          <br><br>
         <li>Altro</li>
          <br><br>
-       
+     
         </ol>
     </div>
     <div class="lateraledestra">
@@ -74,30 +76,9 @@
          </div>
         </div>
     <div class="scheda2">
-       <form action="" method="post">  
-            <label for="numero">Inserisci importo (in €): </label>
-            <br><br>
-            <input type="number" id="numero" name="numero">
-            <br><br>
-            <label for="data">Inserisci la data dell'importo:</label>
-            <br><br>
-            <input type="date" id="data" name="data">
-            <br><br>
-            <label for="pagamento">Inserisci metodo di pagamento:</label>
-            <br><br>
-            <select id="pagamento" name="pagamento">
-            <option value="carta">Carta di credito</option>
-            <option value="contanti" selected>Contanti</option>
-            <option value="buoni pasto" selected>Buoni pasto</option>
-            <option value="vuoto" selected> </option>
-            </select>
-            <br><br>
-            <label for="descrizione">Breve descrizione:</label>
-            <br><br>
-            <textarea id="descrizione" name="descrizione" rows="2" cols="50" ></textarea>
-            <br><br>
-            <button type="submit">Invia</button>
-        </form>
+        <div> 
+            {% block contenuto%}{%endblock%}
+        </div>
     </div>  
 </div>
  </body>
