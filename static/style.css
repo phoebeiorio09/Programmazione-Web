@@ -1,4 +1,4 @@
-body { background-color: rgb(198, 250, 185); }
+body { background-image: url("foto.jpg"); background-size: cover;background-position: center; background-repeat: no-repeat; }
 h1   { color: rgb(1, 66, 1); 
        text-align: center;
        text-transform: uppercase}
@@ -9,8 +9,8 @@ p {color: rgb(1, 66, 1);}
 .laterale{text-align:left;  width: 300px; background-color: rgb(255, 255, 255);flex-shrink: 0; margin: 10px; padding: 15px;}
 .lateraledestra { flex:1 ;margin: 10px; padding: 20px;background-color: rgb(255, 255, 255);}
 .destra-sinistra{display: flex; gap: 20px; padding: 0 20px 20px 20px;}
-.scheda{ margin: 10px;padding: 15px;background-color: rgb(198, 250, 185);border: 1px solid #d8d1c2; border-radius: 10px; text-align: center;}
+.scheda{ margin: 10px;padding: 15px;background-color: rgb(180, 223, 203);border: 1px solid #d8d1c2; border-radius: 10px; text-align: center;}
 .scheda-titolo{color: rgb(1, 66, 1); text-align: center; text-transform: uppercase}
 .riga{display: flex;justify-content: center; gap: 10px;}
-.scheda2{ margin: 10px;padding: 20px;background-color: rgb(198, 250, 185);border: 1px solid #d8d1c2; border-radius: 10px;}
+.scheda2{ margin: 10px;padding: 20px;background-color: rgb(180, 223, 203);border: 1px solid #d8d1c2; border-radius: 10px;}
 button {margin-top: 18px;padding: 10px 20px;background-color: #ffffff;color: rgb(1, 66, 1);border: 1;border-radius: 6px;}
