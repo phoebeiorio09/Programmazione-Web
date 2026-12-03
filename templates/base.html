@@ -17,7 +17,7 @@
        <h3>Tipo di spesa da memorizzare:</h3>
         <ol>
       {%for x in spese  %}
-        <li><a href="{{x}}" url for ></a></li>
+        <li><a href="{{url_for('inseriscispesa')}}" >{{x}}</a></li>
             {% endfor %}
         </ol>
     </div>
