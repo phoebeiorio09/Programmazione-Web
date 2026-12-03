@@ -5,7 +5,7 @@ lista_spese=["Mutuo casa", "Assicurazione auto","Assicurazione sulla vita", "Bol
 
 @app.route("/")
 def homepage():
-    return render_template("base.html", spese=lista_spese)
+    return render_template("homepage.html", spese=lista_spese)
 
 @app.route("/inseriscispesa")
 def inseriscispesa():
